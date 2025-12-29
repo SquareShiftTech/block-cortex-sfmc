@@ -1,4 +1,4 @@
-connection: "@{CONNECTION_NAME}"
+connection: "salesforce_marketing_cloud_sfmc"
 
 # include explores and other objects
 include: "/explores/**/*.explore"

@@ -1,5 +1,5 @@
 view: job_agg {
-  sql_table_name: `@{GCP_PROJECT_ID}.@{REPORTING_DATASET}.JobAgg` ;;
+  sql_table_name: `bigquery-expertise.CORTEX_SFMC_REPORTING.JobAgg` ;;
 
   dimension: email_name {
     type: string
